@@ -62,4 +62,4 @@ streamlit run app.py
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-Built with ❤️ by [Your Name/GitHub Handle]
+Built with ❤️ by Muhammad Adeel
